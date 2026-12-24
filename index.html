@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Backend Architecture & Robotics | Portfolio</title>
+    <title>Sofian Triadi (Ipul) | Software Engineer & Robotics</title>
     <meta name="description"
-        content="Portfolio of a Backend Developer specializing in high-performance systems and robotics automation.">
+        content="Portofolio Sofian Triadi (Ipul) — Mahasiswa D3 RPLA Telkom University yang fokus pada Backend Development, Embedded Systems, dan Robotika.">
 
     <!-- Fonts: Inter (Body) & JetBrains Mono (Code/Headings) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600;700&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
@@ -23,15 +23,16 @@
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">DEV<span class="highlight">.Sofian Triadi</span></a>
-            <ul class="nav-links">
+            <a href="#hero" class="logo">DEV<span class="highlight">.ipul</span></a>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#about">Tentang</a></li>
                 <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#experience">Pengalaman</a></li>
                 <li><a href="#projects">Proyek</a></li>
                 <li><a href="#contact">Kontak</a></li>
-                <li><a href="flow-state.html" class="special-link">Flow State [beta]</a></li>
+                <li><a href="flow-state.html" class="special-link">Flow State [lab]</a></li>
             </ul>
-            <div class="mobile-menu-toggle" id="mobile-toggle">
+            <div class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle Menu">
                 <span></span><span></span><span></span>
             </div>
         </div>
@@ -41,12 +42,15 @@
     <header id="hero" class="hero-section">
         <div class="container">
             <div class="hero-content">
-                <p class="overline">Status Sistem: <span class="status-ok">ONLINE</span></p>
-                <h1>Portofolio.<br>Sofian Triadi <span class="typewriter">realitas</span>.</h1>
-                <p class="subtitle">Backend Engineer // Robotics Enthusiast</p>
+                <p class="overline"><span class="status-dot"></span> Status Sistem: <span class="status-ok">ONLINE</span> // Bandung, ID</p>
+                <h1>Sofian Triadi<br><span class="typewriter">Backend</span><span class="cursor">|</span></h1>
+                <p class="subtitle">
+                    Mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi di Telkom University. 
+                    Membangun sistem backend yang solid, aplikasi web full-stack, serta pemrograman robotika dan sistem tertanam.
+                </p>
                 <div class="cta-group">
-                    <a href="#projects" class="btn btn-primary">Proyek</a>
-                    <a href="#contact" class="btn btn-secondary">Media Sosial</a>
+                    <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+                    <a href="https://github.com/reii5" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub @reii5</a>
                 </div>
             </div>
         </div>
@@ -58,26 +62,33 @@
         <!-- About -->
         <section id="about" class="section">
             <div class="container">
-                <h2 class="section-title">01. /About</h2>
+                <h2 class="section-title">01. /Tentang</h2>
                 <div class="about-grid">
                     <div class="about-text">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam voluptatum quas
-                            consequatur quis delectus eos asperiores qui, laboriosam ducimus magnam consequuntur harum
-                            natus mollitia sint repudiandae numquam. Accusamus, laudantium aut..
+                        <p>
+                            Halo, panggil saya <strong>Ipul</strong>. Saya seorang developer dan pegiat robotika yang saat ini menempuh pendidikan D3 Rekayasa Perangkat Lunak Aplikasi (RPLA) di <strong>Universitas Telkom</strong>, Bandung.
                         </p>
-                        <p>aadalah pokoknya</p>
+                        <p>
+                            Ketertarikan utama saya berada di persimpangan antara <strong>Backend Architecture</strong> (Laravel, REST API, message broker, database relasional/NoSQL) dan <strong>Embedded Systems & Robotics</strong> (ESP32, ROS Noetic, OpenCV, serta pemrograman robot tari humanoid). Di luar kuliah, saya suka bereksperimen dengan server Linux Armbian, Rust, dan perangkat lunak open-source.
+                        </p>
                     </div>
                     <div class="about-visual">
-                        <!-- Placeholder for a technical schematic or code snippet/image -->
                         <div class="code-block">
-                            <pre><code>class Engineer(Human):
-    def __init__(self):
-        self.stack = ["Python", "Java"]
-        self.passion = "Backend"
+                            <div class="code-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="filename">profile.py</span>
+                            </div>
+                            <pre><code><span class="kw">class</span> <span class="cls">Developer</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(self):
+        self.name = <span class="str">"Sofian Triadi (Ipul)"</span>
+        self.role = <span class="str">"Backend & Robotics Dev"</span>
+        self.campus = <span class="str">"Telkom University"</span>
+        self.stack = [<span class="str">"Laravel"</span>, <span class="str">"Java"</span>, <span class="str">"Python"</span>, <span class="str">"Rust"</span>]
 
-    def build(self):
-        while True:
-            optimize()</code></pre>
+    <span class="kw">def</span> <span class="fn">build</span>(self):
+        <span class="kw">return</span> <span class="str">"Scalable systems & smart robots"</span></code></pre>
                         </div>
                     </div>
                 </div>
@@ -85,51 +96,60 @@
         </section>
 
         <!-- Skills -->
-        <section id="skills" class="section user-select-none">
-            <!-- user-select-none to prevent text selection on rapid clicking if we add interactivity later -->
+        <section id="skills" class="section">
             <div class="container">
                 <h2 class="section-title">02. /Keahlian</h2>
                 <div class="skills-grid">
                     <div class="skill-category">
                         <h3>&lt;Bahasa /&gt;</h3>
                         <ul>
-                            <li>Python</li>
-                            <li>Java</li>
-                            <li>jawa hehe</li>
-                            <li>Palembang bos</li>
+                            <li>PHP & JavaScript (HTML/CSS)</li>
+                            <li>Java (OOP, Swing, JavaFX)</li>
+                            <li>Python (OpenCV, YOLO)</li>
+                            <li>C / C++ & Rust</li>
+                            <li>SQL (MySQL, PostgreSQL)</li>
                         </ul>
                     </div>
                     <div class="skill-category">
-                        <h3>&lt;Sistem_Inti /&gt;</h3>
+                        <h3>&lt;Backend_&_Web /&gt;</h3>
                         <ul>
-                            <li>basic aja sih pythonnya</li>
-                            <li>yapping</li>
-                            <li>alhamdulilah</li>
-                            <li>System Design</li>
+                            <li>Laravel & REST API</li>
+                            <li>RabbitMQ (Event-Driven)</li>
+                            <li>RBAC & Midtrans Integration</li>
+                            <li>MongoDB & Supabase</li>
+                            <li>Git, GitHub Actions & Docker</li>
                         </ul>
                     </div>
                     <div class="skill-category">
-                        <h3>&lt;Robotika /&gt;</h3>
+                        <h3>&lt;Robotika_&_IoT /&gt;</h3>
                         <ul>
-                            <li>ROS (Robot Operating System)</li>
-                            <li>OpenCV / Computer Vision</li>
-                            <li>PID Control Integration</li>
-                            <li>IoT Protocols (MQTT)</li>
+                            <li>ROS Noetic & OpenCM9.04</li>
+                            <li>ESP32 / ESP32-S3 (PlatformIO)</li>
+                            <li>Computer Vision (OpenCV)</li>
+                            <li>Linux (Ubuntu & Armbian Server)</li>
+                            <li>Bluetooth Controller (Bluepad32)</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Experience placeholder -->
+        <!-- Experience -->
         <section id="experience" class="section">
             <div class="container">
-                <h2 class="section-title">03. /LOG</h2>
+                <h2 class="section-title">03. /Log_Pengalaman</h2>
                 <div class="timeline">
                     <div class="timeline-item">
-                        <span class="date">2023 - Sekarang</span>
-                        <h3>masih mahasigma</h3>
-                        <p>semoga aja tambah jago</p>
+                        <span class="date">2026 - Sekarang</span>
+                        <h3>Programmer — Robotic SAS (Badaya SAS)</h3>
+                        <p class="role-org">Divisi KRSTI (Kontes Robot Seni Tari Indonesia)</p>
+                        <p>Memprogram robot tari humanoid menggunakan ROS Noetic, OpenCM9.04, dan servo Dynamixel. Turut menyusun proposal kompetisi robot Mini Forklift & Transporter serta menjadi mentor PlatformIO untuk rekan tim.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2025 - Sekarang</span>
+                        <h3>Mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi</h3>
+                        <p class="role-org">Universitas Telkom, Bandung</p>
+                        <p>Fokus pada Pemrograman Berbasis Web, Pemrograman Berorientasi Objek (Java), Sistem Basis Data, Keamanan Perangkat Lunak, serta Mikrokontroler & IoT.</p>
                     </div>
                 </div>
             </div>
@@ -138,35 +158,56 @@
         <!-- Projects -->
         <section id="projects" class="section">
             <div class="container">
-                <h2 class="section-title">04. /DEPLOYMENT</h2>
+                <h2 class="section-title">04. /Proyek</h2>
                 <div class="projects-grid">
                     <article class="project-card">
                         <div class="card-header">
-                            <span class="folder-icon">📁</span>
+                            <span class="folder-icon">{ }</span>
                             <div class="links">
-                                <a href="#">apaya</a>
-                                <a href="#">biasa</a>
+                                <a href="https://github.com/reii5/cam_adbrust" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                             </div>
                         </div>
-                        <h3>pernah ngoding</h3>
-                        <p> pernah membuat tubes robotika dengan arduino
-                        </p>
+                        <h3>cam_adb (Rust)</h3>
+                        <p>Aplikasi desktop berbasis Rust untuk melakukan streaming kamera smartphone Android (via ADB & scrcpy) menjadi virtual webcam di Windows dengan latensi rendah.</p>
                         <ul class="tech-stack">
-                            <li>Python</li>
-                            <li>ROS</li>
-                            <li>OpenCV</li>
+                            <li>Rust</li>
+                            <li>ADB</li>
+                            <li>scrcpy</li>
+                            <li>FFmpeg</li>
                         </ul>
                     </article>
+
                     <article class="project-card">
                         <div class="card-header">
-                            <span class="folder-icon">📁</span>
+                            <span class="folder-icon">{ }</span>
+                            <div class="links">
+                                <a href="https://github.com/reii5" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            </div>
                         </div>
-                        <h3>pusing euy</h3>
-                        <p>doain ajalah yang terbaik</p>
+                        <h3>Sistem Peminjaman Ruangan Fakultas</h3>
+                        <p>Aplikasi web dengan arsitektur Frontend & Backend terpisah. Mendukung autentikasi, Role-Based Access Control (RBAC), serta antrean pesan asinkron.</p>
                         <ul class="tech-stack">
-                            <li>Java</li>
-                            <li>python</li>
-                            <li>sedikit yapping</li>
+                            <li>Laravel</li>
+                            <li>PostgreSQL</li>
+                            <li>RabbitMQ</li>
+                            <li>RBAC</li>
+                        </ul>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="card-header">
+                            <span class="folder-icon">{ }</span>
+                            <div class="links">
+                                <span class="badge-mini">Hardware</span>
+                            </div>
+                        </div>
+                        <h3>Transporter & Mini Forklift Robot</h3>
+                        <p>Pengembangan robot transporter Mecanum/differential-drive dan mini forklift scissor-lift yang dikendalikan secara nirkabel menggunakan controller PS4.</p>
+                        <ul class="tech-stack">
+                            <li>ESP32</li>
+                            <li>C++</li>
+                            <li>PlatformIO</li>
+                            <li>Bluepad32</li>
                         </ul>
                     </article>
                 </div>
@@ -176,18 +217,18 @@
         <!-- Contact -->
         <section id="contact" class="section">
             <div class="container text-center">
-                <h2 class="section-title">05. /Media Sosial</h2>
-                <p class="contact-desc">chat aja pasti saya bales kok</p>
-
+                <h2 class="section-title justify-center">05. /Kontak</h2>
+                <p class="contact-desc">Terbuka untuk diskusi proyek, kolaborasi robotika, maupun peluang magang di bidang Software Engineering.</p>
 
                 <div class="social-links-container">
-                    <p class="overline">tinggal teken</p>
                     <div class="social-buttons">
-                        <a href="https://www.instagram.com/sfiantradi?igsh=MWF1aTdudXZ5YXZicA==" target="_blank"
-                            class="btn btn-secondary social-btn">
+                        <a href="https://github.com/reii5" target="_blank" rel="noopener noreferrer" class="btn btn-primary social-btn">
+                            GitHub
+                        </a>
+                        <a href="https://www.instagram.com/sfiantradi?igsh=MWF1aTdudXZ5YXZicA==" target="_blank" rel="noopener noreferrer" class="btn btn-secondary social-btn">
                             Instagram
                         </a>
-                        <a href="https://wa.me/083185980568" target="_blank" class="btn btn-secondary social-btn">
+                        <a href="https://wa.me/6283185980568" target="_blank" rel="noopener noreferrer" class="btn btn-secondary social-btn">
                             WhatsApp
                         </a>
                     </div>
@@ -198,7 +239,7 @@
 
     <footer>
         <div class="container">
-            <p>Designed & Built by <span class="highlight">Antigravity</span></p>
+            <p>Built by <span class="highlight">Sofian Triadi (Ipul)</span> &copy; 2026</p>
         </div>
     </footer>
 
